@@ -138,8 +138,29 @@
     /* ======================================================================
        WORK / ORGANIZATION EXPERIENCE (newest first)
        ====================================================================== */
-    experience: [
-      {
+      experience: [
+        {
+          org: 'Land Transportation Franchising and Regulatory Board',
+          logo: 'assets/logos/LTFRB.png',
+          role: 'IT Intern',
+          period: '15 Aug 2026 - 13 Nov 2026',
+          summary: 'Completed an IT internship at LTFRB Davao, gaining practical experience in web development, data management, and government operations. Collaborated with government personnel while developing technical, communication, and teamwork skills.',
+          responsibilities: [
+            'Frontend Web Development',
+            'System Design and Enhancement',
+            'Data Encoding and Management',
+            'Data Cleaning and Validation',
+            'Government Records Management',
+            'Team Collaboration and Communication'
+          ],
+          achievements: [
+            'Contributed to the development of the Inspection Record System',
+            'Led frontend development tasks for the Verification Update module',
+            'Supported the digitization and organization of government records',
+            'Gained hands-on experience in government IT operations and public service'
+          ]
+        },
+        {
         org: 'Information Systems Student Association',
         logo: 'assets/logos/ISSA.png',
         role: 'Creative Head',
