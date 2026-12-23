@@ -139,6 +139,27 @@
        WORK / ORGANIZATION EXPERIENCE (newest first)
        ====================================================================== */
       experience: [
+          {
+          org: 'College of Engineering and Architecture (CEA)',
+          logo: 'assets/logos/CEA.png',
+          role: 'Student Assistant',
+          period: '31 Jan 2025 - 16 July 2026',
+          summary: 'Provided administrative and clerical support to the College of Engineering and Architecture, assisting professors and department personnel with daily academic and office operations. Helped manage documents, organize records, prepare administrative materials, and facilitate departmental tasks while developing strong organizational, communication, and coordination skills.',
+          responsibilities: [
+            'Administrative and Clerical Support',
+            'Faculty and Professor Assistance',
+            'Document Preparation and Management',
+            'Records Organization and Filing',
+            'Departmental Coordination',
+            'Office Operations and Administrative Support'
+          ],
+          achievements: [
+            'Provided consistent administrative support to professors and department personnel',
+            'Assisted in managing academic documents, records, and office files',
+            'Supported the preparation and organization of departmental materials',
+            'Contributed to the smooth and efficient daily operations of the department'
+          ]
+        },
         {
           org: 'Land Transportation Franchising and Regulatory Board',
           logo: 'assets/logos/LTFRB.png',
