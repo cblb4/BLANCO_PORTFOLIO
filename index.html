@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glass Portfolio</title>
+<meta name="claude:search" content="A single-page creative portfolio template in an iOS and visionOS glassmorphism style. Visitors watch a multilingual Hello greeting, browse About, Skills, Experience, a Finder-style certificate folder window, a filterable project gallery and Education. Dark navy frosted-glass panels with a floating dock, clock and music widget. All content is placeholder text to replace.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#060a1c">
+<script>
+/* Apply the saved theme before first paint so a refresh never flashes the wrong mode. */
+(function () {
+  var t = 'night';
+  try { var s = localStorage.getItem('portfolio-theme'); if (s === 'day' || s === 'night') t = s; } catch (e) {}
+  document.documentElement.setAttribute('data-theme', t);
+  var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', t === 'day' ? '#e8ecfa' : '#060a1c');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Ambient background: three slow-drifting colour fields behind all glass -->
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- Shared gradients for folder icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gFolderBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#3b5bd6"/></linearGradient>
+    <linearGradient id="gFolderFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4ff"/><stop offset="1" stop-color="#4d74f0"/></linearGradient>
+  </defs>
+</svg>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- ============ Landing ============ -->
+    <section id="home" class="sec hero-sec" aria-labelledby="hero-title">
+      <div class="hero glass">
+        <div class="hero-top">
+          <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="true" aria-label="Night mode">
+            <span class="tt-ic sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></span>
+            <span class="tt-ic moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 019.8 3.5a8.5 8.5 0 1010.7 10.7z"/></svg></span>
+            <span class="tt-thumb" aria-hidden="true"></span>
+            <span class="sr-only" id="theme-label">Night mode</span>
+          </button>
+          <div class="clock" role="timer" aria-label="Current local time and date">
+            <span class="clock-time" id="clock-time"></span>
+            <span class="clock-date" id="clock-date"></span>
+          </div>
+        </div>
+
+        <div class="float-layer" id="float-layer" aria-hidden="true"></div>
+
+        <div class="hero-main">
+          <h1 id="hero-title">
+            <span class="sr-only">Hello, I’m <span data-bind="profile.name"></span>, <span data-bind="profile.title"></span></span>
+            <span class="hello" aria-hidden="true"><span id="hello-word">Hello</span></span>
+          </h1>
+          <p class="iam">I’m <span class="grad" data-bind="profile.name"></span></p>
+          <p class="roles" id="roles"></p>
+          <p class="intro" data-bind="profile.intro"></p>
+
+          <div class="cta">
+            <a class="btn primary" href="#projects">Explore My Work <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <span id="resume-hero"></span>
+          </div>
+
+          <a class="scroll-ind" href="#about" aria-label="Scroll to About">
+            <span class="mouse" aria-hidden="true"><i></i></span><span>Scroll</span>
+          </a>
+        </div>
+
+        <div class="marquee-bar">
+          <div class="marquee" role="group" aria-label="Technology stack">
+            <div class="track" id="marquee"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About + Skills ============ -->
+    <div class="duo">
+      <section id="about" class="sec" aria-labelledby="about-h">
+        <header class="sec-head"><h2 id="about-h"><i class="dot"></i>About Me</h2></header>
+        <div class="about glass reveal" id="about-card"></div>
+      </section>
+
+      <section id="skills" class="sec" aria-labelledby="skills-h">
+        <header class="sec-head"><h2 id="skills-h"><i class="dot"></i>Skills &amp; Expertise</h2></header>
+        <div class="skills-grid" id="skills-grid"></div>
+      </section>
+    </div>
+
+    <!-- ============ Experience ============ -->
+    <section id="experience" class="sec" aria-labelledby="exp-h">
+      <header class="sec-head"><h2 id="exp-h"><i class="dot"></i>Work Experience</h2></header>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- ============ Certificates ============ -->
+    <section id="certificates" class="sec" aria-labelledby="cert-h">
+      <header class="sec-head">
+        <h2 id="cert-h"><i class="dot"></i>Certificates &amp; Achievements</h2>
+        <p class="sec-sub">Open a folder to browse what’s inside.</p>
+      </header>
+      <div class="certs glass reveal">
+        <ul class="folder-grid" id="folder-grid"></ul>
+        <div class="badge-row" id="badge-row"></div>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section id="projects" class="sec" aria-labelledby="proj-h">
+      <header class="sec-head"><h2 id="proj-h"><i class="dot"></i>My Projects</h2></header>
+      <div class="proj-bar">
+        <div class="seg" id="cat-seg" role="group" aria-label="Project category"></div>
+        <p class="proj-count" id="proj-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="sub-chips" id="sub-chips" role="group" aria-label="Project type"></div>
+      <div class="proj-grid" id="proj-grid"></div>
+      <div class="more-row"><button type="button" class="btn ghost" id="proj-more" hidden>Show more projects</button></div>
+    </section>
+
+    <!-- ============ Education ============ -->
+    <section id="education" class="sec" aria-labelledby="edu-h">
+      <header class="sec-head"><h2 id="edu-h"><i class="dot"></i>Education</h2></header>
+      <div class="edu-grid" id="edu-grid"></div>
+    </section>
+
+  </div>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer id="contact" class="foot">
+  <div class="wrap">
+    <div class="foot-bar glass">
+      <div class="foot-brand">
+        <p data-bind="site.closing"></p>
+      </div>
+      <div class="foot-social" id="foot-social"></div>
+      <div class="foot-end">
+        <span id="foot-email"></span>
+        <button type="button" class="icon-btn lg" id="to-top" aria-label="Back to top"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> <span data-bind="profile.name"></span>. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating navigation dock -->
+<nav class="dock glass" aria-label="Sections" id="dock"></nav>
+
+<!-- Floating music widget (optional) -->
+<aside class="music glass" id="music" aria-label="Music player" hidden></aside>
+
+<!-- Full-size image viewer for project work -->
+<dialog class="lightbox" id="lightbox" aria-label="Project image viewer"></dialog>
+
+<!-- Certificate folder window -->
+<dialog class="finder" id="finder" aria-labelledby="finder-title"></dialog>
+
+<script src="js/content.js"></script>
+<script src="js/tech-icons.js"></script>
+<script src="js/components.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
