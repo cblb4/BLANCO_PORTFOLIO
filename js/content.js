@@ -27,8 +27,24 @@
         'Mindanao, Web Designer/Developer, and Graphic Designer passionate about blending ' +
         'creativity and technology to create meaningful digital experiences.',
       bio: [
-        'I am Carlos Benedict Blanco, an Information Systems student at Mapúa Malayan Colleges Mindanao and a creative individual with a passion for turning ideas into meaningful visual and digital experiences. My journey into creativity and technology began in Grade 7, driven by an early enthusiasm for computers and curiosity about what could be created with them. During that time, I started exploring graphic design and learning how to code, gradually developing an interest in understanding how code works, reading and interpreting it, and discovering how technology can bring ideas to life. What began as simple curiosity eventually grew into a lasting passion that continues to shape my creative and technical pursuits.',
-        'As an Information Systems student, I bring together creativity and technology, applying both perspectives to design and development. I am particularly drawn to the balance between simplicity, depth, and visual storytelling, believing that effective designs are not necessarily the most complex, but those that communicate with intention. I enjoy exploring different creative disciplines, particularly 3D art and minimalist design, while experimenting with forms, dimensions, and digital experiences. Through continuous learning and experimentation, I strive to refine my skills and develop a creative approach that bridges aesthetics and functionality. Ultimately, I aspire to create work that is thoughtful, distinctive, and meaningful.'
+        'I am Carlos Benedict Blanco, an Information Systems student at Mapúa Malayan Colleges ' +
+          'Mindanao and a creative individual with a passion for turning ideas into meaningful ' +
+          'visual and digital experiences. My journey into creativity and technology began in Grade ' +
+          '7, driven by an early enthusiasm for computers and curiosity about what could be created ' +
+          'with them. During that time, I started exploring graphic design and learning how to ' +
+          'code, gradually developing an interest in understanding how code works, reading and ' +
+          'interpreting it, and discovering how technology can bring ideas to life. What began as ' +
+          'simple curiosity eventually grew into a lasting passion that continues to shape my ' +
+          'creative and technical pursuits.',
+        'As an Information Systems student, I bring together creativity and technology, applying ' +
+          'both perspectives to design and development. I am particularly drawn to the balance ' +
+          'between simplicity, depth, and visual storytelling, believing that effective designs are ' +
+          'not necessarily the most complex, but those that communicate with intention. I enjoy ' +
+          'exploring different creative disciplines, particularly 3D art and minimalist design, ' +
+          'while experimenting with forms, dimensions, and digital experiences. Through continuous ' +
+          'learning and experimentation, I strive to refine my skills and develop a creative ' +
+          'approach that bridges aesthetics and functionality. Ultimately, I aspire to create work ' +
+          'that is thoughtful, distinctive, and meaningful.'
       ],
       location: 'Davao City, Philippines',
       email: 'carlosbenedictblanco@gmail.com',
@@ -127,50 +143,56 @@
     /* ======================================================================
        WORK / ORGANIZATION EXPERIENCE (newest first)
        ====================================================================== */
-      experience: [
-          {
-          org: 'College of Engineering and Architecture (CEA)',
-          logo: 'assets/logos/CEA.png',
-          role: 'Student Assistant',
-          period: '31 Jan 2025 - 16 July 2026',
-          summary: 'Provided administrative and clerical support to the College of Engineering and Architecture, assisting professors and department personnel with daily academic and office operations. Helped manage documents, organize records, prepare administrative materials, and facilitate departmental tasks while developing strong organizational, communication, and coordination skills.',
-          responsibilities: [
-            'Administrative and Clerical Support',
-            'Faculty and Professor Assistance',
-            'Document Preparation and Management',
-            'Records Organization and Filing',
-            'Departmental Coordination',
-            'Office Operations and Administrative Support'
-          ],
-          achievements: [
-            'Provided consistent administrative support to professors and department personnel',
-            'Assisted in managing academic documents, records, and office files',
-            'Supported the preparation and organization of departmental materials',
-            'Contributed to the smooth and efficient daily operations of the department'
-          ]
-        },
-        {
-          org: 'Land Transportation Franchising and Regulatory Board',
-          logo: 'assets/logos/LTFRB.png',
-          role: 'IT Intern',
-          period: '15 Aug 2026 - 13 Nov 2026',
-          summary: 'Completed an IT internship at LTFRB Davao, gaining practical experience in web development, data management, and government operations. Collaborated with government personnel while developing technical, communication, and teamwork skills.',
-          responsibilities: [
-            'Frontend Web Development',
-            'System Design and Enhancement',
-            'Data Encoding and Management',
-            'Data Cleaning and Validation',
-            'Government Records Management',
-            'Team Collaboration and Communication'
-          ],
-          achievements: [
-            'Contributed to the development of the Inspection Record System',
-            'Led frontend development tasks for the Verification Update module',
-            'Supported the digitization and organization of government records',
-            'Gained hands-on experience in government IT operations and public service'
-          ]
-        },
-        {
+    experience: [
+      {
+        org: 'College of Engineering and Architecture (CEA)',
+        logo: 'assets/logos/CEA.png',
+        role: 'Student Assistant',
+        period: '31 Jan 2025 - 16 July 2026',
+        summary: 'Provided administrative and clerical support to the College of Engineering and ' +
+          'Architecture, assisting professors and department personnel with daily academic and ' +
+          'office operations. Helped manage documents, organize records, prepare administrative ' +
+          'materials, and facilitate departmental tasks while developing strong organizational, ' +
+          'communication, and coordination skills.',
+        responsibilities: [
+          'Administrative and Clerical Support',
+          'Faculty and Professor Assistance',
+          'Document Preparation and Management',
+          'Records Organization and Filing',
+          'Departmental Coordination',
+          'Office Operations and Administrative Support'
+        ],
+        achievements: [
+          'Provided consistent administrative support to professors and department personnel',
+          'Assisted in managing academic documents, records, and office files',
+          'Supported the preparation and organization of departmental materials',
+          'Contributed to the smooth and efficient daily operations of the department'
+        ]
+      },
+      {
+        org: 'Land Transportation Franchising and Regulatory Board',
+        logo: 'assets/logos/LTFRB.png',
+        role: 'IT Intern',
+        period: '15 Aug 2026 - 13 Nov 2026',
+        summary: 'Completed an IT internship at LTFRB Davao, gaining practical experience in web ' +
+          'development, data management, and government operations. Collaborated with government ' +
+          'personnel while developing technical, communication, and teamwork skills.',
+        responsibilities: [
+          'Frontend Web Development',
+          'System Design and Enhancement',
+          'Data Encoding and Management',
+          'Data Cleaning and Validation',
+          'Government Records Management',
+          'Team Collaboration and Communication'
+        ],
+        achievements: [
+          'Contributed to the development of the Inspection Record System',
+          'Led frontend development tasks for the Verification Update module',
+          'Supported the digitization and organization of government records',
+          'Gained hands-on experience in government IT operations and public service'
+        ]
+      },
+      {
         org: 'Information Systems Student Association',
         logo: 'assets/logos/ISSA.png',
         role: 'Creative Head',
@@ -479,8 +501,10 @@
 
     /* ======================================================================
        PROJECTS
-       thumb = light image for the card.  full = optional original opened in the viewer.
-       gallery = optional extra images.  repo / live / figma = optional links (leave out to hide).
+       thumb = the design image (the card automatically uses a light copy from assets/thumbs/, see tools/build-thumbs.py).
+       pages = optional list of { src, label } for designs with several images (brochure spreads, infographic sections...).
+       repo / live / figma = optional links (leave out to hide).
+       Tags: tools first, then format, purpose and style (for example: Figma, Poster, Event Promotion).
        ====================================================================== */
     projects: [
       /* ---- Graphic Design ---- */
@@ -491,34 +515,34 @@
         description: 'A Wild West-inspired visual identity for the ISSA Acquaintance Party, bringing the ' +
           'spirit of the frontier to life through western-inspired typography, rustic elements, and ' +
           'cowboy aesthetics.',
-        tags: ['Adobe Photoshop', 'Adobe Illustrator', 'Event Poster', 'Western Theme', 'Vintage Typography'],
+        tags: ['Adobe Photoshop', 'Adobe Illustrator', 'Poster', 'Event Promotion', 'Western Theme'],
         thumb: 'assets/poster/issa-acquaintance-party-thumb.png'
       },
       {
         category: 'graphic',
-        sub: 'Social Media Graphics',
+        sub: 'Creative Campaigns',
         title: 'Minds in Motion (Information Systems)',
         description: 'A bold 3D-typography poster for Minds in Motion 2025, spotlighting the Information ' +
           'Systems program with the rallying line “Code. Connect. Conquer.”',
-        tags: ['Adobe Dimension', 'Adobe Illustrator', '3D Typography', 'Event Poster', 'Tech Theme'],
+        tags: ['Adobe Dimension', 'Adobe Illustrator', 'Poster', 'Event Promotion', '3D Typography'],
         thumb: 'assets/poster/MIM.png'
       },
       {
         category: 'graphic',
-        sub: 'Posters & Publications',
+        sub: 'Creative Campaigns',
         title: 'Minds in Motion (Computer Science)',
         description: 'A clean, airy poster for the Computer Science track of Minds in Motion 2025, built ' +
           'around a keyboard floating in soap bubbles for a playful, modern feel.',
-        tags: ['Adobe Dimension', 'Adobe Illustrator', 'Adobe Photoshop', 'Event Poster', 'Minimalist', '3D Render'],
+        tags: ['Adobe Dimension', 'Adobe Illustrator', 'Adobe Photoshop', 'Poster', 'Event Promotion'],
         thumb: 'assets/poster/MIM(CS).png'
       },
       {
         category: 'graphic',
-        sub: 'Marketing Materials',
+        sub: 'Social Media Graphics',
         title: 'CCIS: GENERAL ASSEMBLY 2024',
         description: 'A vibrant illustrated announcement for the CCIS General Assembly 2024, showing students ' +
           'in motion against a futuristic campus skyline.',
-        tags: ['Canva', 'Adobe Illustrator', 'Event Announcement', 'Illustration', 'Social Media Post'],
+        tags: ['Canva', 'Adobe Illustrator', 'Social Media', 'Announcement', 'Illustration'],
         thumb: 'assets/poster/CCIS-General-Assembly-2024.png'
       },
       {
@@ -527,7 +551,7 @@
         title: 'CCIS Week: Love between the lines',
         description: 'A playful, code-inspired heart made of wireframe lines for CCIS Week 2025, blending ' +
           'romance and programming under the theme “Love Between the Lines.”',
-        tags: ['Adobe Illustrator', 'Figma', 'Event Branding', 'Social Media Post', 'Pixel Typography'],
+        tags: ['Adobe Illustrator', 'Figma', 'Social Media', 'Event Promotion', 'Pixel Typography'],
         thumb: 'assets/poster/CCIS-Week-Love-between-the-lines.png'
       },
       {
@@ -536,115 +560,116 @@
         title: 'CCIS Week: Love between the lines (Draft)',
         description: 'An early concept for CCIS Week 2025 featuring a glowing stage and spotlights, exploring ' +
           'a dramatic, showbiz take on the “Love Between the Lines” theme.',
-        tags: ['Canva', 'Adobe Photoshop', 'Concept Draft', 'Event Branding', 'Social Media Post'],
+        tags: ['Canva', 'Adobe Photoshop', 'Social Media', 'Concept Draft', 'Event Promotion'],
         thumb: 'assets/poster/CCIS-Week-Love-between-the-lines-draft.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Social Media Graphics',
         title: 'DurainPy: She Builds with Python',
         description: 'A bright, scrapbook-style speaker announcement for DurianPy’s “She Builds with Python” ' +
           'event, celebrating women in tech with a warm, welcoming look.',
-        tags: ['Figma', 'Adobe Illustrator', 'Speaker Announcement', 'Social Media Post', 'Community Event'],
-        thumb: 'assets/poster/DurainPy-She-Builds-with-Python.png'
+        tags: ['Figma', 'Adobe Illustrator', 'Social Media', 'Speaker Announcement', 'Community Event'],
+        thumb: 'assets/poster/DurainPy-She-Builds-with-Python.png',
+        figma: 'https://www.figma.com/design/0oBsZ0Ot1CukSzXIu4fhAo/DurianPy---March-meetup?node-id=0-1&t=DVG2mRsCa93m1e1Z-1'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Social Media Graphics',
         title: 'CCIS 2024: General Assembly',
         description: 'A sleek widescreen banner for the CCIS General Assembly 2024, using a bright futuristic ' +
           'scene to set the tone for the event’s theme of innovation.',
-        tags: ['Canva', 'Event Banner', 'Futuristic', 'Announcement'],
+        tags: ['Canva', 'Banner', 'Announcement', 'Event Promotion', 'Futuristic'],
         thumb: 'assets/poster/CCIS-2024-General-Assembly.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Posters & Publications',
         title: 'CEA: Engage',
         description: 'A cinematic environmental-awareness poster for CEA Engage’s tree planting drive, pairing ' +
           'a lush tree-on-globe visual with a clear call to climate action.',
-        tags: ['Canva', 'Awareness Campaign', 'Event Poster', 'Photo Manipulation'],
+        tags: ['Canva', 'Poster', 'Awareness Campaign', 'Photo Manipulation'],
         thumb: 'assets/poster/CEA-Engage.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Social Media Graphics',
         title: 'CCIS: Foundation Week',
         description: 'A festive, color-rich design for CCIS Foundation Week, drawing on traditional patterns ' +
           'and banners to capture the energy of the celebration.',
-        tags: ['Adobe Illustrator', 'Event Branding', 'Social Media Post', 'Festive Theme'],
+        tags: ['Adobe Illustrator', 'Social Media', 'Event Promotion', 'Festive Theme'],
         thumb: 'assets/poster/CCIS-Foundation-Week.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Social Media Graphics',
         title: 'API: Hack the system',
         description: 'A neon, terminal-style banner promoting an offensive security and ethical hacking ' +
           'session, designed to feel immediately technical and high-energy.',
-        tags: ['Canva', 'Event Banner', 'Cybersecurity', 'Futuristic'],
+        tags: ['Canva', 'Banner', 'Event Promotion', 'Cybersecurity', 'Neon Glow'],
         thumb: 'assets/poster/API-Hack-the-system.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Marketing Materials',
         title: 'API Shirt Design',
         description: 'A striking shirt design for the Association of Proactive Innovators, combining a bold ' +
           'portrait with layered “Innovators” typography and a retro-futuristic palette.',
-        tags: ['Adobe Illustrator', 'Adobe Photoshop', 'Apparel Design', 'Merchandise', 'Typography'],
+        tags: ['Adobe Illustrator', 'Adobe Photoshop', 'Apparel', 'Merchandise', 'Typography'],
         thumb: 'assets/poster/API-Shirt-Design.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Branding & Visual Identity',
         title: 'Association of proactive innovators PFP',
         description: 'A glowing circular profile picture for the Association of Proactive Innovators’ C++ Lab, ' +
           'built around a circuit-brain emblem and a digital-age theme.',
-        tags: ['Canva', 'Profile Picture', 'Organization Branding', 'Workshop Promo'],
+        tags: ['Canva', 'Profile Picture', 'Branding', 'Neon Glow'],
         thumb: 'assets/poster/Association-of-proactive-innovators-PFP.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Marketing Materials',
         title: 'PyConf Shirt Design',
         description: 'A retro wireframe shirt design for PyConf Mini Davao 2024, pairing a warped grid map of ' +
           'Mindanao with bold, playful lettering in purple and yellow.',
-        tags: ['Canva', 'Apparel Design', 'Merchandise', 'Event Branding'],
+        tags: ['Canva', 'Apparel', 'Merchandise', 'Event Promotion', 'Retro Grid'],
         thumb: 'assets/poster/PyConf-Shirt-Design.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Marketing Materials',
         title: 'CCIS Shirt Design',
         description: 'A bold, glitch-inspired shirt design for the Computer Student Society, with ' +
           'neon-gradient lettering that gives the organization a confident, high-tech identity.',
-        tags: ['Adobe Illustrator', 'Adobe Photoshop', 'Apparel Design', 'Merchandise', 'Organization Branding'],
+        tags: ['Adobe Illustrator', 'Adobe Photoshop', 'Apparel', 'Merchandise', 'Branding'],
         thumb: 'assets/poster/CCIS-Shirt-Design.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Marketing Materials',
         title: 'Passion Project',
         description: 'A personal product-photography style piece featuring a strawberry frappuccino with ' +
           'dynamic splashes and floating fruit for a fresh, eye-catching look.',
-        tags: ['Adobe Photoshop', 'Personal Project', 'Product Advertisement', 'Photo Manipulation'],
+        tags: ['Adobe Photoshop', 'Product Ad', 'Photo Manipulation', 'Personal Project'],
         thumb: 'assets/poster/Passion-Project.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Posters & Publications',
         title: 'Passion Project 2',
         description: 'A personal magazine-style cover on medical biotechnology, mixing glowing bubbles, hands ' +
           'and capsules into a vivid, futuristic editorial layout.',
-        tags: ['Adobe Illustrator', 'Canva', 'Personal Project', 'Editorial Layout', 'Magazine Cover'],
+        tags: ['Adobe Illustrator', 'Canva', 'Magazine Cover', 'Editorial Layout', 'Personal Project'],
         thumb: 'assets/poster/Passion-Project-2.png'
       },
       {
         category: 'graphic',
-        sub: 'Creative Campaigns',
+        sub: 'Branding & Visual Identity',
         title: 'ISSA: Logo',
         description: 'A crest-style logo for the Information Systems Student Association, combining a ' +
           'circuit-board shield with the tagline “Shaping Future of Information Systems.”',
-        tags: ['Canva', 'Adobe Illustrator', 'Logo Design', 'Brand Identity', 'Emblem'],
+        tags: ['Canva', 'Adobe Illustrator', 'Logo Design', 'Branding', 'Emblem'],
         thumb: 'assets/poster/ISSA-Logo.png'
       },
       {
@@ -653,7 +678,7 @@
         title: 'DurianPy 2025: Theme Explanation',
         description: 'An explainer slide for PyCon Davao 2025, unpacking the theme “Panaghiusa” (unity) with a ' +
           'friendly layout rooted in Davao’s local landmarks.',
-        tags: ['Figma', 'Adobe Illustrator', 'Social Media Carousel', 'Event Branding', 'Explainer Graphic'],
+        tags: ['Figma', 'Adobe Illustrator', 'Social Media', 'Event Promotion', 'Explainer Graphic'],
         thumb: 'assets/poster/DurianPy-2025-Panaghiusa.png'
       },
       {
@@ -662,8 +687,75 @@
         title: 'DurianPy 2025: Introduction',
         description: 'An introduction slide for PyCon Davao 2025 that pairs a Mount Apo-inspired landscape ' +
           'with a Python mascot and a clear two-day program overview.',
-        tags: ['Figma', 'Adobe Illustrator', 'Social Media Carousel', 'Event Branding', 'Illustration'],
+        tags: ['Figma', 'Adobe Illustrator', 'Social Media', 'Event Promotion', 'Illustration'],
         thumb: 'assets/poster/DurianPy-2025-Introduction.png'
+      },
+      {
+        category: 'graphic',
+        sub: 'Marketing Materials',
+        title: 'PyCon Davao 2025 Merch',
+        description: 'A coordinated merch set for PyCon Davao 2025 “Panaghiusa”: a T-shirt, lanyard and ' +
+          'participant wristbands that carry one warm, pattern-rich identity from badge to ' +
+          'wardrobe.',
+        tags: ['Figma', 'Adobe Illustrator', 'Merchandise', 'Branding', 'Event Promotion'],
+        thumb: 'assets/merch/Pycon-Davao-Merch-2025-T-Shirt-Design.png',
+        pages: [
+          { src: 'assets/merch/Pycon-Davao-Merch-2025-T-Shirt-Design.png', label: 'T-shirt' },
+          { src: 'assets/merch/Pycon-Davao-Merch-2025-Lanyard-Design.png', label: 'Lanyard' },
+          {
+            src: 'assets/merch/Pycon-Davao-Merch-2025-Wristband-Design.png',
+            label: 'Wristbands'
+          }
+        ],
+        figma: 'https://www.figma.com/design/IgjiRP1ZqZurmVD8Mz0sgW/Pycon-Davao---Merch-2025?node-id=1-10160&t=I12FblBEf6BCCpgA-1'
+      },
+      {
+        category: 'graphic',
+        sub: 'Marketing Materials',
+        title: 'ISSA Program Fair: Flyer Design',
+        description: 'A bright, print-ready flyer introducing Information Systems at Mapúa Malayan Colleges ' +
+          'Mindanao, with circular photo frames, a plain-language definition of the program and a ' +
+          'QR code to learn more.',
+        tags: ['Figma', 'Adobe Illustrator', 'Flyer', 'Marketing Collateral', 'Event Promotion'],
+        thumb: 'assets/merch/ISSA-Program-Fair-Flyer-Design.png'
+      },
+      {
+        category: 'graphic',
+        sub: 'Marketing Materials',
+        title: 'ISSA Program Fair: Flyer Design 2026',
+        description: 'A bold blue flyer for the ISSA Program Fair 2026, pairing hexagon photo frames with the ' +
+          'tagline “Innovate, Analyze, Transform” and a QR code that invites students to join.',
+        tags: ['Figma', 'Adobe Illustrator', 'Flyer', 'Marketing Collateral', 'Event Promotion'],
+        thumb: 'assets/merch/ISSA-Program-Fair-Flyer-Design-2026.png'
+      },
+      {
+        category: 'graphic',
+        sub: 'Marketing Materials',
+        title: 'ISSA Program Fair: Brochure 2026',
+        description: 'A tri-fold brochure for the ISSA Program Fair 2026 that walks prospective students ' +
+          'through what Information Systems is, why study it and where it leads, in a bold red and ' +
+          'navy layout with real student photos.',
+        tags: ['Figma', 'Adobe Illustrator', 'Brochure', 'Marketing Collateral', 'Print Design'],
+        thumb: 'assets/merch/ISSA-Program-Fair-Brochure-2026.png',
+        pages: [
+          { src: 'assets/merch/ISSA-Program-Fair-Brochure-2026.png', label: 'Mockup' },
+          { src: 'assets/merch/3 Outside spread.png', label: 'Outside spread' },
+          { src: 'assets/merch/2 Inside spread.png', label: 'Inside spread' }
+        ]
+      },
+      {
+        category: 'graphic',
+        sub: 'Posters & Publications',
+        title: 'Greek Civilizations Infographic',
+        description: 'A richly illustrated infographic on ancient Greece, from the four types of government to ' +
+          'the three architectural orders, set on parchment tones with classical motifs.',
+        tags: ['Figma', 'Adobe Illustrator', 'Infographic', 'Education', 'Illustration'],
+        thumb: 'assets/merch/Inforgraphics.png',
+        pages: [
+          { src: 'assets/merch/Inforgraphics.png', label: 'Front' },
+          { src: 'assets/merch/BACK INFOG.png', label: 'Back' },
+          { src: 'assets/merch/credit infog.png', label: 'Credits' }
+        ]
       },
 
       /* ---- Website Development ---- */
