@@ -27,19 +27,8 @@
         'Mindanao, Web Designer/Developer, and Graphic Designer passionate about blending ' +
         'creativity and technology to create meaningful digital experiences.',
       bio: [
-        'I am Carlos Benedict Blanco, an Information Systems student at Mapúa Malayan Colleges ' +
-          'Mindanao and a creative individual with a passion for turning ideas into meaningful ' +
-          'visual experiences. My fascination with creativity began in Grade 7, when I first ' +
-          'discovered my interest and potential in art. Although I did not immediately pursue it, ' +
-          'that passion continued to grow, leading me to explore different creative disciplines, ' +
-          'particularly 3D art and minimalist design,',
-        'As an Information Systems student, I bring together creativity and technology, applying ' +
-          'both perspectives to design and development. I am drawn to the balance between ' +
-          'simplicity, depth, and visual storytelling, believing that effective designs are not ' +
-          'necessarily the most complex, but those that communicate with intention. I enjoy ' +
-          'experimenting with forms, dimensions, and digital experiences while continuously ' +
-          'refining my craft. Ultimately, I aspire to create work that is thoughtful, distinctive, ' +
-          'and meaningful.'
+        'I am Carlos Benedict Blanco, an Information Systems student at Mapúa Malayan Colleges Mindanao and a creative individual with a passion for turning ideas into meaningful visual and digital experiences. My journey into creativity and technology began in Grade 7, driven by an early enthusiasm for computers and curiosity about what could be created with them. During that time, I started exploring graphic design and learning how to code, gradually developing an interest in understanding how code works, reading and interpreting it, and discovering how technology can bring ideas to life. What began as simple curiosity eventually grew into a lasting passion that continues to shape my creative and technical pursuits.',
+        'As an Information Systems student, I bring together creativity and technology, applying both perspectives to design and development. I am particularly drawn to the balance between simplicity, depth, and visual storytelling, believing that effective designs are not necessarily the most complex, but those that communicate with intention. I enjoy exploring different creative disciplines, particularly 3D art and minimalist design, while experimenting with forms, dimensions, and digital experiences. Through continuous learning and experimentation, I strive to refine my skills and develop a creative approach that bridges aesthetics and functionality. Ultimately, I aspire to create work that is thoughtful, distinctive, and meaningful.'
       ],
       location: 'Davao City, Philippines',
       email: 'carlosbenedictblanco@gmail.com',
