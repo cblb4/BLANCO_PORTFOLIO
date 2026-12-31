@@ -248,10 +248,16 @@
         <p>${esc(p.description)}</p>
         ${tags(p.tags)}
         ${
-          p.repo || p.live || p.figma
+          p.repo || p.live || p.figma !== undefined
             ? `<div class="plinks">
           ${p.repo ? `<a class="icon-link" href="${esc(p.repo)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(p.title)} on GitHub">${icon('github')}<span>Code</span></a>` : ''}
-          ${p.figma ? `<a class="icon-link" href="${esc(p.figma)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(p.title)} Figma design">${icon('figma')}<span>Figma</span></a>` : ''}
+          ${
+            p.figma
+              ? `<a class="icon-link" href="${esc(p.figma)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(p.title)} Figma design">${icon('figma')}<span>Figma</span></a>`
+              : p.figma === ''
+                ? `<button type="button" class="icon-link is-empty" data-empty="Figma link isn’t set yet. Add it in js/content.js (figma).">${icon('figma')}<span>Figma</span></button>`
+                : ''
+          }
           ${p.live ? `<a class="icon-link" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(p.title)} live preview">${icon('external')}<span>Live</span></a>` : ''}
         </div>`
             : ''

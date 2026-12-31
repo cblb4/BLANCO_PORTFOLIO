@@ -454,6 +454,31 @@
             verifyUrl: 'https://www.linkedin.com/learning/certificates/21d3642cdd12de9a83f61daf8ec7872ab0dfc84ed8f46fdae5dae98c011509fb?trk=share_certificate'
           }
         ]
+      },
+      {
+        id: 'research',
+        name: 'Research Paper Acceptance',
+        description:
+          'Acceptance notices for our paper on integrating Design Science Research and Agile methodology ' +
+          'for enrollment system development, accepted at CCCIS 2026 and ICSIE 2027.',
+        items: [
+          {
+            title: 'CCCIS 2026: Notification of Acceptance',
+            issuer: 'International Conference on Computer Communication and Information Systems (CCCIS 2026)',
+            date: 'Melaka, Malaysia · September 25-27, 2026',
+            thumb: 'assets/certs/cccis-2026-notification-of-acceptance.png',
+            pdf: 'assets/certs/cccis-2026-notification-of-acceptance.pdf',
+            verifyUrl: 'https://www.cccis.org/'
+          },
+          {
+            title: 'ICSIE 2027: Notification of Acceptance',
+            issuer: 'International Conference on Software and Information Engineering (ICSIE 2027)',
+            date: 'Tokyo, Japan · January 15-17, 2027',
+            thumb: 'assets/certs/icsie-2027-notification-of-acceptance.png',
+            pdf: 'assets/certs/icsie-2027-notification-of-acceptance.pdf',
+            verifyUrl: 'https://www.icsie.org/index.html'
+          }
+        ]
       }
     ],
 
@@ -825,6 +850,19 @@
         tags: ['Figma', 'UI/UX design', 'Website Design', 'Community Website', 'Design System'],
         thumb: 'assets/websites/durianpy-website.png',
         figma: 'https://www.figma.com/design/WsnOfLCNdQH7NBuAntGsTA/DurianPy---Website--Draft-?node-id=288-791&t=8XALKaaxg0EWof8v-1'
+      },
+      {
+        category: 'web',
+        sub: 'UI/UX Projects',
+        title: 'PyCon Davao 2025: Landing Page',
+        description:
+          'A landing page design for PyCon Davao 2025, Mindanao’s largest Python summit. The hero pairs the ' +
+          'snake-and-durian PyCon wordmark with Mount Apo and the Davao durian monument, with a clear ' +
+          'headline, a friendly mascot, and an early-bird tickets button, all in a warm purple and orange ' +
+          'palette that makes the event feel local and welcoming.',
+        tags: ['Figma', 'UI/UX Design', 'Landing Page', 'Event Website', 'Community Event'],
+        thumb: 'assets/websites/pycon-davao-2025-landing-page.png',
+        figma: ''   // paste the Figma link between the quotes
       }
     ],
 

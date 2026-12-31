@@ -1744,6 +1744,14 @@ svg.soc-glyph {
 .icon-link:hover {
   color: var(--blue);
 }
+/* Placeholder (empty link) renders as a <button>: strip the browser's button box. */
+button.icon-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
 .more-row {
   display: flex;
   justify-content: center;

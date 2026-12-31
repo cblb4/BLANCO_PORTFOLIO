@@ -366,13 +366,16 @@
       $('#preview-title', dlg).textContent = c.title;
       $('#preview-issuer', dlg).textContent = c.issuer;
       $('#preview-date', dlg).textContent = c.date;
-      $('#preview-actions', dlg).innerHTML = UI.link({
-        href: c.verifyUrl,
-        label: 'Verify credential',
-        cls: 'btn primary sm',
-        ico: 'external',
-        hint: 'Verification link isn’t set yet. Add it in js/content.js.',
-      });
+      $('#preview-actions', dlg).innerHTML =
+        UI.link({
+          href: c.verifyUrl,
+          label: c.pdf ? 'Visit website' : 'Verify credential',
+          cls: 'btn primary sm',
+          ico: 'external',
+          hint: 'Link isn’t set yet. Add it in js/content.js (verifyUrl).',
+        }) +
+        // Optional: `pdf` adds an "Open PDF" button for the original document.
+        (c.pdf ? UI.link({ href: c.pdf, label: 'Open PDF', cls: 'btn ghost sm', ico: 'download' }) : '');
       preview().hidden = false;
       $('[data-preview-close]', dlg).focus();
     }
