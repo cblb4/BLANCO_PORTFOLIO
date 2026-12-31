@@ -852,18 +852,15 @@
         figma: 'https://www.figma.com/design/WsnOfLCNdQH7NBuAntGsTA/DurianPy---Website--Draft-?node-id=288-791&t=8XALKaaxg0EWof8v-1'
       },
       {
-        category: 'web',
-        sub: 'UI/UX Projects',
-        title: 'PyCon Davao 2025: Landing Page',
-        description:
-          'A landing page design for PyCon Davao 2025, Mindanao’s largest Python summit. The hero pairs the ' +
-          'snake-and-durian PyCon wordmark with Mount Apo and the Davao durian monument, with a clear ' +
-          'headline, a friendly mascot, and an early-bird tickets button, all in a warm purple and orange ' +
-          'palette that makes the event feel local and welcoming.',
-        tags: ['Figma', 'UI/UX Design', 'Landing Page', 'Event Website', 'Community Event'],
-        thumb: 'assets/websites/pycon-davao-2025-landing-page.png',
-        figma: ''   // paste the Figma link between the quotes
-      }
+      category: 'web',
+      sub: 'UI/UX Design',
+      title: 'PyCon Davao 2025 – Landing Page',
+      description:
+        'Inspired by Davao’s sunset, local culture, and Python programming, the design features vibrant colors, playful illustrations, and bold typography. Centered on Panaghiusa (unity), it celebrates collaboration within the technology community.',
+      tags: ['Figma', 'UI/UX Design', 'Web Design', 'Landing Page', 'Event Website'],
+      thumb: 'assets/websites/pycon-davao-2025-landing-page.png',
+      figma: 'https://www.figma.com/design/DhkIasMA0dbLko6jtOB4Rh/Pycon-Davao-2025---Website?node-id=1-388&t=5ZRN42thLKmVZx5U-1'
+      } 
     ],
 
     /* ======================================================================
